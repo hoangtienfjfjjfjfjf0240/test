@@ -1,0 +1,5 @@
+{
+  "name": "Lottie Studio AI",
+  "description": "A professional Lottie JSON editor featuring AI-powered palette generation and design trend insights using Google Gemini models.",
+  "requestFramePermissions": []
+}
